@@ -4,11 +4,11 @@
 
 ID | THEME | AS A/AN | I WANT TO.. | SO THAT.. | PRIORITY | STATUS
 -- | -- | -- | -- | -- | -- | --
-1 | Funtional-Requirements | Admin | I can crud user | I can manage user accounts in the system | Required | DONE
-2 | Funtional-Requirements | Admin | I can crud doctor | I can manage doctor accounts in the system | Required | DONE
-3 | Funtional-Requirements | Admin | I can create a doctor's appointment | I can manage the doctor's free time slots | Required | DONE
-4 | Funtional-Requirements | Admin | I can crud clinic | I can manage clinics in the system | Required | DONE
-5 | Funtional-Requirements | Admin | I can crud specialty | I can manage specialties in the system | Required | DONE
+1 | Funtional-Requirement | Admin | I can crud user | I can manage user accounts in the system | Required | DONE
+2 | Funtional-Requirement | Admin | I can crud doctor | I can manage doctor accounts in the system | Required | DONE
+3 | Funtional-Requirement | Admin | I can create a doctor's appointment | I can manage the doctor's free time slots | Required | DONE
+4 | Funtional-Requirement | Admin | I can crud clinic | I can manage clinics in the system | Required | DONE
+5 | Funtional-Requirement | Admin | I can crud specialty | I can manage specialties in the system | Required | DONE
 
 <!--EndFragment-->
 </body>
@@ -18,8 +18,8 @@ ID | THEME | AS A/AN | I WANT TO.. | SO THAT.. | PRIORITY | STATUS
 
 ID | THEME | AS A/AN | I WANT TO.. | SO THAT.. | PRIORITY | STATUS
 -- | -- | -- | -- | -- | -- | --
-1 | Functional-Requirements | Doctor | I want to be able to book my appointments | I can manage my own free time slots | Required | DONE
-2 | Functional-Requirements | Doctor | I can manage patients | I can confirm the patient's appointment or not, and will also send the medical bill with it | Required | DONE
+1 | Functional-Requirement | Doctor | I want to be able to book my appointments | I can manage my own free time slots | Required | DONE
+2 | Functional-Requirement | Doctor | I can manage patients | I can confirm the patient's appointment or not, and will also send the medical bill with it | Required | DONE
 
 <!--EndFragment-->
 </body>
